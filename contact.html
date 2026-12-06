@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | OM Commerce Classes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="navbar">
+        <div class="bar">
+            <a class="brand" href="index.html">OM Commerce Classes <span class="place">Jabalpur</span></a>
+            <button type="button" id="menu-button">Menu</button>
+            <nav>
+                <ul class="menu" id="menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a class="active" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="dark">
+            <div class="container">
+                <p class="kicker">Take the next step</p>
+                <h1>Begin your commerce journey with us.</h1>
+                <p>Want to know more about a course, class schedule or admission? Get in touch with the institute.</p>
+                <ul>
+                    <li>Ask about the course that suits your academic goals.</li>
+                    <li>Get details about classes and admission.</li>
+                    <li>Speak with the institute for current batch information.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <div class="container contact-grid">
+                <div class="card">
+                    <h2>Course enquiry &amp; contact</h2>
+                    <p class="label">Institute</p>
+                    <p>OM Commerce Classes</p>
+                    <p class="label">Location</p>
+                    <p>Jabalpur, Madhya Pradesh, India</p>
+                    <p class="label">Phone and WhatsApp</p>
+                    <p><a href="tel:+919826132337">+91 98261 32337</a></p>
+                    <p class="label">Address</p>
+                    <p>Golebazar, Jabalpur, MP</p>
+                    <p class="label">Office hours</p>
+                    <p>9:00 AM to 9:00 PM</p>
+                    <p><a href="https://www.google.com/maps/search/OM+Commerce+Classes+Jabalpur">View on Google Maps</a></p>
+                    <a class="button button-red" href="tel:+919826132337">Call us</a>
+                    <a class="button button-green" href="https://wa.me/919826132337">WhatsApp us</a>
+                </div>
+
+                <div class="card" id="enquiry">
+                    <h2>Send an enquiry on WhatsApp</h2>
+                    <p>Fill in your details and tap the button. WhatsApp opens with your message ready to send.</p>
+                    <label for="name">Name</label>
+                    <input class="field" type="text" id="name" name="name" maxlength="40">
+                    <label for="phone">Phone number</label>
+                    <input class="field" type="text" id="phone" name="phone" maxlength="10">
+                    <p class="label">Course you are interested in</p>
+                    <label><input type="radio" id="course1" name="course" value="Class 11 and 12 Commerce"> Class 11 &amp; 12 Commerce</label>
+                    <label><input type="radio" id="course2" name="course" value="CA, CS, CMA"> CA, CS, CMA</label>
+                    <label><input type="radio" id="course3" name="course" value="B.Com and M.Com"> B.Com &amp; M.Com</label>
+                    <p class="error" id="form-message"></p>
+                    <a class="button button-green" id="send-whatsapp" href="https://wa.me/919826132337">Send on WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>OM Commerce Classes, Golebazar, Jabalpur</p>
+            <p>Call: <a href="tel:+919826132337">+91 98261 32337</a></p>
+        </div>
+    </footer>
+
+    <a class="call-button" href="tel:+919826132337">Call us</a>
+    <script src="script.js"></script>
+</body>
+</html>

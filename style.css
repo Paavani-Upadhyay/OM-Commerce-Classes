@@ -1,0 +1,154 @@
+/* Palette: navy #1B3A6B, red #C62828, light red #FFB4B4, white #FFFFFF, grey #F4F6FA, text #222222 */
+/* Fonts: Cormorant Garamond for headings, Dancing Script for the tagline, Arial for body text */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222222;
+}
+
+h1, h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    color: #1B3A6B;
+    line-height: 1.2;
+    margin-bottom: 14px;
+}
+
+h1 { font-size: 40px; }
+h2 { font-size: 24px; }
+
+p { margin-bottom: 14px; max-width: 600px; }
+ul { margin: 0 0 14px 20px; }
+a { color: #C62828; text-decoration: none; }
+img { max-width: 100%; height: auto; border-radius: 10px; }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+section { padding: 48px 0; }
+.grey { background-color: #F4F6FA; }
+.kicker { color: #C62828; font-weight: bold; font-size: 14px; margin-bottom: 8px; }
+
+/* Dark (navy) sections */
+.dark { background-color: #1B3A6B; color: #FFFFFF; }
+.dark h1, .dark h2 { color: #FFFFFF; }
+.dark .kicker { color: #FFB4B4; }
+
+/* Navbar */
+#navbar {
+    background-color: #FFFFFF;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 3px solid #C62828;
+}
+.bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px 16px;
+}
+.brand { font-family: "Cormorant Garamond", Georgia, serif; font-size: 24px; font-weight: bold; color: #1B3A6B; }
+.place { display: block; font-family: Arial, sans-serif; font-size: 12px; color: #C62828; }
+#menu-button { background-color: #1B3A6B; color: #FFFFFF; border: none; border-radius: 6px; padding: 10px 16px; font-size: 16px; }
+nav { width: 100%; }
+.menu { display: none; list-style: none; margin: 0; }
+.menu.open { display: block; }
+.menu li a { display: block; padding: 12px 0; border-top: 1px solid #E3E8F2; font-weight: bold; color: #1B3A6B; }
+.menu li a:hover, .menu li a.active { color: #C62828; }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; padding: 56px 0; }
+.circle { position: absolute; top: -90px; right: -90px; width: 260px; height: 260px; border-radius: 50%; background-color: #24477F; }
+.content { position: relative; }
+.accent { color: #FFB4B4; }
+.tagline { font-family: "Dancing Script", cursive; font-size: 28px; line-height: 1.3; }
+
+/* Buttons */
+.button {
+    display: inline-block;
+    padding: 14px 22px;
+    margin: 8px 8px 0 0;
+    border: 2px solid #C62828;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.button-red { background-color: #C62828; color: #FFFFFF; }
+.button-red:hover { background-color: #A32020; }
+.button-green { background-color: #1E8E4E; border-color: #1E8E4E; color: #FFFFFF; }
+.button-green:hover { background-color: #17703D; border-color: #17703D; }
+.button-line { background-color: transparent; border-color: #FFFFFF; color: #FFFFFF; }
+.button-line:hover { background-color: #FFFFFF; color: #1B3A6B; }
+
+/* Highlight box (38+) */
+.highlight { margin-top: 32px; padding: 28px; border: 1px solid #6D86B3; max-width: 480px; }
+.big-number { font-family: "Cormorant Garamond", Georgia, serif; font-size: 64px; line-height: 1; color: #FFB4B4; }
+
+/* Stats, cards and photos */
+.stats, .cards, .photos, .contact-grid { display: grid; gap: 16px; }
+.stats { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); text-align: center; }
+.cards { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin: 20px 0; }
+.photos { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.contact-grid { grid-template-columns: 1fr; }
+.stat { background-color: #F4F6FA; padding: 24px; border-radius: 10px; }
+.stat strong { display: block; font-family: "Cormorant Garamond", Georgia, serif; font-size: 36px; color: #1B3A6B; }
+.stat p { margin: 0 auto; }
+
+.card {
+    background-color: #FFFFFF;
+    padding: 24px;
+    border: 1px solid #D9DFEC;
+    border-top: 4px solid #C62828;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #C9D1E0;
+    transition: box-shadow 0.3s;
+}
+.card:hover { box-shadow: 0 6px 16px #AEB9D0; }
+
+/* Testimonials */
+.quote { background-color: #FFFFFF; padding: 20px; border-left: 4px solid #C62828; border-radius: 8px; }
+.quote .name { font-weight: bold; color: #1B3A6B; margin: 0; }
+
+/* Contact page */
+.label { color: #C62828; font-weight: bold; font-size: 14px; margin-bottom: 2px; }
+.card label { display: block; margin-bottom: 6px; }
+.field { width: 100%; padding: 10px; margin-bottom: 14px; border: 1px solid #9AA8C4; border-radius: 6px; font-size: 16px; }
+
+.error { color: #C62828; font-weight: bold; }
+
+/* Footer and sticky call button */
+footer { background-color: #142B50; color: #FFFFFF; text-align: center; padding: 28px 0 90px 0; }
+footer a { color: #FFB4B4; }
+footer p { margin: 0 auto 6px auto; }
+.call-button {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 20;
+    padding: 14px 20px;
+    background-color: #C62828;
+    color: #FFFFFF;
+    font-weight: bold;
+    border-radius: 30px;
+    box-shadow: 0 2px 8px #666666;
+}
+.call-button:hover { background-color: #A32020; }
+
+/* Tablet and desktop */
+@media (min-width: 768px) {
+    h1 { font-size: 46px; }
+    #menu-button { display: none; }
+    nav { width: auto; }
+    .menu, .menu.open { display: flex; }
+    .menu li a { padding: 8px 16px; border-top: none; }
+    .contact-grid { grid-template-columns: 1fr 1fr; }
+}
